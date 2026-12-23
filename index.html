@@ -135,7 +135,7 @@
   /* ---------- tour: sticky phone, screens change with the step in view ---------- */
   .tour { display:grid; grid-template-columns:1fr 1fr; gap:4cqi; padding:0 6cqi }
   .stick { position:sticky; top:12vh; height:76vh; display:grid; place-items:center }
-  .stick .phoneshot { position:relative }
+  .stick .phoneshot { position:relative; width:min(300px, 70cqi, 34vh) }   /* 34vh keeps the 402:874 phone inside the 76vh sticky box on short windows */
   /* plain cross-fade in place: no sliding, so no edge of one screen shows while another arrives, and no black behind */
   .stick .phoneshot { background:var(--cream) }
   .stick img { position:absolute; inset:0; opacity:0; transition:opacity .3s ease }
